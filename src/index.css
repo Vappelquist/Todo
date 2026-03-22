@@ -1,0 +1,82 @@
+:root {
+  --bg-color: #14213d;
+  --Title-color: #fca311;
+  --header-color: #e5e5e5;
+}
+* {
+  padding: 0;
+  border: 0;
+  margin: 0;
+}
+/* .Input {
+  display: flex;
+  flex-direction: column;
+  justify-self: center;
+} */
+/* .lists-container {
+  display: flex;
+  flex-direction: row;
+} */
+body {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  background-color: var(--bg-color);
+}
+.body-container {
+  display: flex;
+  flex-direction: column;
+  justify-self: center;
+  background-color: var(--Title-color);
+  border-radius: 0 10px 10px;
+  -webkit-border-radius: 0 10px 10px;
+  -moz-border-radius: 0 10px 10px;
+  -ms-border-radius: 0 10px 10px;
+  -o-border-radius: 0 10px 10px;
+}
+.lists {
+  /* margin: 30vw; */
+  display: flex;
+  flex-direction: row;
+  justify-self: center;
+}
+/* .lists h2 {
+  display: flex;
+  padding: 3rem;
+ } */
+.input-container {
+  justify-items: center;
+  background-color: var(--header-color);
+}
+.input-container h2 {
+  display: flex;
+}
+.done-list {
+  margin-left: 30vw;
+}
+.card-buttons button {
+  justify-content: space-evenly;
+  margin: 1rem;
+}
+
+.todo-list h2 {
+  display: flex;
+  justify-content: center;
+  text-decoration: underline;
+  margin-left: 1em;
+}
+.done-list h2 {
+  text-decoration: underline;
+  margin-right: 1em;
+  display: flex;
+  justify-content: center;
+}
+.TodoCard {
+  justify-items: center;
+}
+.todo-list .TodoCard {
+  margin-left: 1em;
+}
+.done-list .TodoCard {
+  margin-right: 1em;
+}
